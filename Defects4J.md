@@ -4,7 +4,7 @@
 2. Edit the file `defects4j/framework/projects/defects4j.build.xml`:
 * Change line _102_ from `<junit printsummary="yes" haltonfailure="no" haltonerror="no" fork="no" showOutput="true">` to `<junit printsummary="yes" haltonfailure="no" haltonerror="no" fork="yes" forkmode="once" showOutput="true">`
 * Add next line _103_:
-`<jvmarg value="-javaagent:/path/to/jdcallgraph-0.2-agent.jar=/path/to/config.ini" />`
+`<jvmarg value="-javaagent:/path/to/jdcallgraph-0.1-agent.jar" />`
 3. Run it:
 * `defects4j checkout -p Lang -v 1b -w /tmp/Lang1b`
 * `defects4j compile -w /tmp/Lang1b`
