@@ -9,4 +9,4 @@
 * `defects4j checkout -p Lang -v 1b -w /tmp/Lang1b`
 * `defects4j compile -w /tmp/Lang1b`
 * `defects4j test -w /tmp/Lang1b`
-4. JDCallgraph should write the results to your local folder
+4. JDCallgraph writes it results to `/tmp/Lang1b/cg/*` by default.
